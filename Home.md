@@ -1,0 +1,30 @@
+Welcome to the developpements_raspberry wiki!
+---------------------------------------------
+
+Au sujet de AI, IA ou plus précisément de l'apprentissage machine (Machine Learning)
+=====================================================================================
+
+Quelques liens pour des tutos, cours, MOOC, etc..
+- [Fidle](https://gricad-gitlab.univ-grenoble-alpes.fr/talks/fidle/-/wikis/home): MOOC sur ML
+  - https://gricad-gitlab.univ-grenoble-alpes.fr/talks/fidle
+  - [Fidle sur Youtube](https://www.youtube.com/channel/UC4Sukzudhbwr6fs10cXrJsQ) tous les cours
+
+OpenVINO
+========
+Kit logiciel + Harware pour développer ML
+- [OpenVINO](https://docs.openvino.ai/2021.4/openvino_docs_install_guides_installing_openvino_windows.html)
+
+OpenCV
+======
+Kit logiciel pour manipuler des images
+- [LEARN OPENCV in 3 HOURS with Python | Including 3xProjects | Computer Vision - YouTube](https://www.youtube.com/watch?v=WQeoO7MI0Bs)
+- [TOP 10 OPENCV PROJECTS in 2020 - YouTube](https://www.youtube.com/watch?v=wAJY8hTMoRk&list=RDCMUCYUjYU5FveRAscQ8V21w81A&index=2)
+- [Murtaza's Workshop - Robotics and AI - YouTube](https://www.youtube.com/channel/UCYUjYU5FveRAscQ8V21w81A)
+- [OpenCV](https://www.youtube.com/watch?v=_wi2L-KrGqk&list=PLMoSUbG1Q_r9h_imTd2xYCT5udwDMU-sa&index=2)
+
+MOOC ML Inria
+=============
+
+- [Machine learning in Python with scikit-learn](https://www.fun-mooc.fr/fr/cours/machine-learning-python-scikit-learn/)
+
+
