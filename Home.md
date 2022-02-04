@@ -21,6 +21,8 @@ Kit logiciel pour manipuler des images
 - [TOP 10 OPENCV PROJECTS in 2020 - YouTube](https://www.youtube.com/watch?v=wAJY8hTMoRk&list=RDCMUCYUjYU5FveRAscQ8V21w81A&index=2)
 - [Murtaza's Workshop - Robotics and AI - YouTube](https://www.youtube.com/channel/UCYUjYU5FveRAscQ8V21w81A)
 - [OpenCV](https://www.youtube.com/watch?v=_wi2L-KrGqk&list=PLMoSUbG1Q_r9h_imTd2xYCT5udwDMU-sa&index=2)
+- [RubiksCube TwophaseSolver](https://github.com/hkociemba/RubiksCube-TwophaseSolver)
+- [Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector)
 
 MOOC ML Inria
 =============
