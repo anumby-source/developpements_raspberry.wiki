@@ -8,6 +8,7 @@ Quelques liens pour des tutos, cours, MOOC, etc..
 - [Fidle](https://gricad-gitlab.univ-grenoble-alpes.fr/talks/fidle/-/wikis/home): MOOC sur ML
   - https://gricad-gitlab.univ-grenoble-alpes.fr/talks/fidle
   - [Fidle sur Youtube](https://www.youtube.com/channel/UC4Sukzudhbwr6fs10cXrJsQ) tous les cours
+- [Optical Music Recognition Datasets](https://apacha.github.io/OMR-Datasets/#musescore)
 
 OpenVINO
 ========
