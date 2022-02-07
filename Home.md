@@ -25,6 +25,7 @@ Kit logiciel pour manipuler des images
 - [OpenCV](https://www.youtube.com/watch?v=_wi2L-KrGqk&list=PLMoSUbG1Q_r9h_imTd2xYCT5udwDMU-sa&index=2)
 - [RubiksCube TwophaseSolver](https://github.com/hkociemba/RubiksCube-TwophaseSolver)
 - [Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector)
+- [Multi attribute and graph based object detection](https://learnopencv.com/multi-attribute-and-graph-based-object-detection/)
 
 MOOC ML Inria
 =============
