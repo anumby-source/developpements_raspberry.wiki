@@ -10,6 +10,8 @@ Quelques liens pour des tutos, cours, MOOC, etc..
   - [Fidle sur Youtube](https://www.youtube.com/channel/UC4Sukzudhbwr6fs10cXrJsQ) tous les cours
 - [Optical Music Recognition Datasets](https://apacha.github.io/OMR-Datasets/#musescore)
 - [Build a simple neural network in pytorch](https://analyticsindiamag.com/step-by-step-guide-to-build-a-simple-neural-network-in-pytorch-from-scratch/)
+- [Random forests](https://towardsdatascience.com/random-forests-walkthrough-why-are-they-better-than-decision-trees-22e02a28c6bd)
+- [ML natural language](https://scitechdaily.com/demystifying-machine-learning-systems-automatically-describing-neural-network-components-in-natural-language/)
 
 OpenVINO
 ========
