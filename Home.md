@@ -34,4 +34,7 @@ MOOC ML Inria
 
 - [Machine learning in Python with scikit-learn](https://www.fun-mooc.fr/fr/cours/machine-learning-python-scikit-learn/)
 
+Rubik's cube
+============
 
+- [Rubik's cube on Raspberry](https://www.tomshardware.com/news/raspberry-pi-bot-solves-rubiks-cube)
