@@ -12,6 +12,7 @@ Quelques liens pour des tutos, cours, MOOC, etc..
 - [Build a simple neural network in pytorch](https://analyticsindiamag.com/step-by-step-guide-to-build-a-simple-neural-network-in-pytorch-from-scratch/)
 - [Random forests](https://towardsdatascience.com/random-forests-walkthrough-why-are-they-better-than-decision-trees-22e02a28c6bd)
 - [ML natural language](https://scitechdaily.com/demystifying-machine-learning-systems-automatically-describing-neural-network-components-in-natural-language/)
+- [MobileNet SSD : étude d’un détecteur d’objets embarquable entraîné sans images réelles](https://hal.archives-ouvertes.fr/hal-03339794/document)
 
 OpenVINO
 ========
