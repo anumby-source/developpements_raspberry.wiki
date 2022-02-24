@@ -14,6 +14,7 @@ Quelques liens pour des tutos, cours, MOOC, etc..
 - [ML natural language](https://scitechdaily.com/demystifying-machine-learning-systems-automatically-describing-neural-network-components-in-natural-language/)
 - [MobileNet SSD : étude d’un détecteur d’objets embarquable entraîné sans images réelles](https://hal.archives-ouvertes.fr/hal-03339794/document)
 - [Raspberry Pi TensorFlow 2 installation and Yolo V3 object detection](https://www.youtube.com/watch?v=bY_F1hthAZ8)
+- [YOLOv5 object detection on Raspberry pi 4](https://www.youtube.com/watch?v=pIUFXGxR_-Q)
 
 OpenVINO
 ========
