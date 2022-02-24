@@ -13,6 +13,7 @@ Quelques liens pour des tutos, cours, MOOC, etc..
 - [Random forests](https://towardsdatascience.com/random-forests-walkthrough-why-are-they-better-than-decision-trees-22e02a28c6bd)
 - [ML natural language](https://scitechdaily.com/demystifying-machine-learning-systems-automatically-describing-neural-network-components-in-natural-language/)
 - [MobileNet SSD : étude d’un détecteur d’objets embarquable entraîné sans images réelles](https://hal.archives-ouvertes.fr/hal-03339794/document)
+- [Raspberry Pi TensorFlow 2 installation and Yolo V3 object detection](https://www.youtube.com/watch?v=bY_F1hthAZ8)
 
 OpenVINO
 ========
