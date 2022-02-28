@@ -43,4 +43,7 @@ Rubik's cube
 - [Rubik's cube on Raspberry](https://www.tomshardware.com/news/raspberry-pi-bot-solves-rubiks-cube)
 
 ![test video](https://github.com/anumby-source/developpements_raspberry/raw/main/parking_lot_1.mp4)
-[https://github.com/anumby-source/developpements_raspberry/raw/main/parking_lot_1.mp4](test video)
+
+![test video](https://github.com/anumby-source/developpements_raspberry/blob/main/parking_lot_1.mp4)
+
+
